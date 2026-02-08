@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class Table : MonoBehaviour
 {
@@ -19,6 +20,10 @@ public class Table : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.R))
         {
             MainBall.GetComponent<BallController>().ExecuteReset();
+        }
+        if (Input.GetKeyDown(KeyCode.Escape))
+        {
+            SceneManager.LoadScene(0);
         }
     }
 

@@ -1,9 +1,9 @@
-using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class StartButton : ButtonBase
 {
     protected override void Push()
     {
-        Debug.Log("Start");
+        SceneManager.LoadScene(1);
     }
 }

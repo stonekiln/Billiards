@@ -4,6 +4,6 @@ public class ExitButton : ButtonBase
 {
     protected override void Push()
     {
-        Debug.Log("Exit");
+        Application.Quit();
     }
 }

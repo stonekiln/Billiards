@@ -18,7 +18,7 @@ public class TextController : MonoBehaviour
     void Update()
     {
         //currentInfoの数値を取得し、テキストに表示
-        textMesh.GetComponent<TextMeshProUGUI>().text = string.Format("Turn:{0}\nRemaining:{1}\nReset:R\nHide:T", BallController.currentInfo.turn, BallController.currentInfo.ballCount);
+        textMesh.GetComponent<TextMeshProUGUI>().text = string.Format("Turn:{0}\nRemaining:{1}\nReset:R\nHide:T\nQuit:Esc", BallController.currentInfo.turn, BallController.currentInfo.ballCount);
         //Tボタンを押すとテキストを非表示にする
         if (Input.GetKeyDown(KeyCode.T))
         {
